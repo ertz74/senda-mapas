@@ -22,3 +22,18 @@ CoMaps map version. Senda is independent and is not affiliated with CoMaps, Open
 
 Lista completa de CoMaps / Full CoMaps list:
 [copyright.html](https://codeberg.org/comaps/comaps/src/branch/main/data/copyright.html)
+
+## Sitios añadidos / Added places
+
+Los archivos de sitios (`sitios/<versión>/*.bin` en Hugging Face y las publicaciones `sitios-…` en GitHub) **no** son de
+CoMaps: hoteles, tiendas y direcciones de Overture Maps, seleccionados y transformados para la app Senda. El catálogo
+(`meta/sitios.json`) va firmado.
+
+The places files (`sitios/<version>/*.bin` on Hugging Face and the `sitios-…` releases on GitHub) are **not** from CoMaps:
+hotels, shops and addresses from Overture Maps, selected and transformed for the Senda app.
+
+| Fuente / Source | Licencia / Licence |
+|---|---|
+| [Overture Maps Foundation – Places](https://overturemaps.org), con datos de / with data from Meta & Microsoft | [CDLA-Permissive-2.0](https://cdla.dev/permissive-2-0/) |
+| Foursquare – Copyright 2024 Foursquare Labs, Inc. | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| PinMeTo, Krick, RenderSEO, AllThePlaces | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |

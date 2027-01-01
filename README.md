@@ -34,6 +34,6 @@ hotels, shops and addresses from Overture Maps, selected and transformed for the
 
 | Fuente / Source | Licencia / Licence |
 |---|---|
-| [Overture Maps Foundation – Places](https://overturemaps.org), con datos de / with data from Meta & Microsoft | [CDLA-Permissive-2.0](https://cdla.dev/permissive-2-0/) |
-| Foursquare – Copyright 2024 Foursquare Labs, Inc. | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
-| PinMeTo, Krick, RenderSEO, AllThePlaces | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Overture Maps Foundation – Places](https://overturemaps.org), con datos de / with data from Meta, Microsoft, PinMeTo, Krick, RenderSEO, DAC, BrightQuery, Birdeye, Uberall, OpenTravel Alliance ([atribución / attribution](https://docs.overturemaps.org/attribution/)) | [CDLA-Permissive-2.0](https://cdla.dev/permissive-2-0/) |
+| Foursquare – Copyright 2024 Foursquare Labs, Inc. ([NOTICE](https://opensource.foursquare.com/places-notice-txt/)) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| AllThePlaces | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
